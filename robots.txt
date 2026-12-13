@@ -1,16 +1,3 @@
-# Search engines and AI assistants are welcome here.
-User-agent: Googlebot
-User-agent: Bingbot
-User-agent: GPTBot
-User-agent: OAI-SearchBot
-User-agent: ChatGPT-User
-User-agent: ClaudeBot
-User-agent: Claude-SearchBot
-User-agent: PerplexityBot
-User-agent: Google-Extended
-Allow: /
-
+# This site has moved to https://absogrow.pages.dev/
 User-agent: *
 Allow: /
-
-Sitemap: https://absogrow.github.io/sitemap.xml
